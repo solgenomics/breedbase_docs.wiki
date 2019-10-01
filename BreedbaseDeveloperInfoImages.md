@@ -25,7 +25,7 @@ The web interface is implemented via the controllers `SGN::Controller::Image` an
 
 ### Image detail page
 
-Images can be viewed at the URL `/image/<image_id>`.
+Images can be viewed at the URL `/image/view/<image_id>`.
 
 The page displays the following information:
 * different recalculated image sizes
@@ -36,7 +36,10 @@ The page displays the following information:
 
 ### Image upload
 
-The image upload is at the url 
+Images can be uploaded by users with `submitter` privileges. The upload is a two stage process; first the user locates the image on the local storage, clicks upload, and can then view the image as uploaded. If it is ok, the user can click "Store" to store the image in the database.
+
+The image upload is at the url `/image/add`. The page requires a parameter of the object that should be linked to the image, using the parameters `type` and `type_id`. `type` can be stock, organism or other database type. These parameters are required.
+
 ### Image search
 
 
