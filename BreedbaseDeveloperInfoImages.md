@@ -29,10 +29,10 @@ The database image object can be linked to various other data objects in the dat
 
 ## Displaying images on webpages
 
-The mason component `/image/embed_image.mas` can display images right from the database. The parameters are `$dbh` (a database handle), `$image_id` (the database id of the image to be displayed) and `size`, the size of the image (either thumbnail, small, medium or large).
+The mason component `/image/embed_image.mas` can display images right from the database. The parameters are `dbh` (a database handle), `image_id` (the database id of the image to be displayed) and `size`, the size of the image (either thumbnail, small, medium or large).
 
 ```
-<& /image/embed_image.mas, dbh=> $dbh, image_id=>$image_id, size=>'medium' &>
+<& /image/embed_image.mas, dbh => $dbh, image_id => $image_id, size => 'medium' &>
 ```
 
 # Dependencies
