@@ -21,11 +21,25 @@ The database image object can be linked to various other data objects in the dat
 
 ## Web interface
 
-### Image upload
-
-### Image search
+The web interface is implemented via the controllers `SGN::Controller::Image` and `SGN::Controller::AJAX::Image`, with associated mason components in `/image/` in the mason directory.
 
 ### Image detail page
+
+Images can be viewed at the URL `/image/<image_id>`.
+
+The page displays the following information:
+* different recalculated image sizes
+* image name, description, upload user
+* associated tags
+* associated database objects (such as stocks)
+* an optional copyright notice
+
+### Image upload
+
+The image upload is at the url 
+### Image search
+
+
 
 
 ## Image upload - backend scripts
