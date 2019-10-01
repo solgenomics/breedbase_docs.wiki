@@ -48,3 +48,6 @@ The mason component `/image/embed_image.mas` can display images right from the d
 ## Debian packages
 
 `imagemagick`
+
+
+# To Dos
