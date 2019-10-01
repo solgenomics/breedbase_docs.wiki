@@ -35,7 +35,7 @@ The mason component `/image/embed_image.mas` can display images right from the d
 <& /image/embed_image.mas, dbh=> $dbh, image_id=>$image_id, size=>'medium' &>
 ```
 
-# Dependencies in the system
+# Dependencies
 
 ## Debian packages
 
