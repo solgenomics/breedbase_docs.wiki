@@ -19,7 +19,7 @@ The database image object can be linked to various other data objects in the dat
 
 
 
-## Image upload - user interface
+## Image upload - web interface
 
 
 ## Image upload - backend scripts
