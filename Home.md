@@ -1,3 +1,3 @@
 Welcome to the breedbase_docs wiki!
 
-`BreedbaseDeveloperInfoImages`
+[Developer's Guide for Images](BreedbaseDeveloperInfoImages)
