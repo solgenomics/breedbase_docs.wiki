@@ -29,4 +29,4 @@ The database image object can be linked to various other data objects in the dat
 # Dependencies in the system
 
 Debian packages
-imagemagick
+`imagemagick`
