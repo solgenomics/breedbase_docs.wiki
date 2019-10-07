@@ -1,3 +1,5 @@
 Welcome to the breedbase_docs wiki!
 
-[Developer's Guide for Images](BreedbaseDeveloperInfoImages)
+IMPORTANT NOTE: The developer Wiki pages are in the sgn GitHub repo!
+
+thanks!
